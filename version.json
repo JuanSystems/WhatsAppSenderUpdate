@@ -1,11 +1,11 @@
 {
-  "version": "2.4.5",
+  "version": "2.4.6",
   "versionlibraries": "1.8.4",
   "jar": {
     "filename": "WhatsAppSenderG.jar",
     "url": "https://raw.githubusercontent.com/JuanSystems/WhatsAppSenderUpdate/main/WhatsAppSenderG.jar",
     "urljson": "https://raw.githubusercontent.com/JuanSystems/WhatsAppSenderUpdate/main/version.json",
-    "checksum": "843237df02c74e51b9dd8e2dc5cb80ee2058bcc4f27b001a524f4d4ac32bb3de"
+    "checksum": "75cc5193012d3c6f2fe8265f215d52e172ec6cbb589de267946881e949a927e1"
   },
   "libraries": [
     {
